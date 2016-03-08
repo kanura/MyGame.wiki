@@ -1,2 +1,2 @@
 - [[Home|Home]]
-- [[参考サイト|References]]
+- [[References|References]]
